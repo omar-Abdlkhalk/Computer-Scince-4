@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+        <link rel="stylesheet" href="./our-services.css">
+    <title>Computer Scince</title>
+</head>
+<body>
+    <div class="Exams-Schedule">
+    <header>
+        <div class="contan">
+            <div class="logo">
+                <img src="./img/Logo for our services.png" alt="logo" width="100px">
+            </div>
+            <div class="detail">
+                <h3>Faculty of Computers & Information</h3>
+                <p>Kafr El-Sheikh University</p>
+            </div>
+            <nav>
+                <ul>
+                    <li>
+                        <a href="Home.html"><i class="fa-solid fa-house"></i>Home</a>
+                    </li>
+                    <li>
+                        <a href="About.html"><i class="fa-solid fa-cube"></i></i>About</a>
+                    </li>
+                    <li>
+                        <a href="Services.html"> <i class="fa-solid fa-grip"></i>Services</a>
+                    </li>
+                    <li>
+                        <a href="New.html"><i class="fa-solid fa-newspaper"></i>New</a>
+                    </li>
+                    <li>
+                        <a href="Contact.html"> <i class="fa-solid fa-headset"></i>Contact</a>
+                    </li>
+                </ul>
+            </nav>
+        <a href="./About-Team-1.html" class="info"><i class="fa-solid fa-code"></i></a>
+
+<div class="user-menu">
+    <div class="user-icon">
+        <i class="fa-solid fa-user" id="user"></i>
+        <a href="#" onclick="toggleMenu(event)">
+            <i class="fa-solid fa-angle-down" id="Arr"></i>
+        </a>
+    </div>
+    <div class="dropdown" id="dropdownMenu">
+        <a href="login.html">Login</a>
+        <a href="register.html">Sign Up</a>
+    </div>
+</div>
+</div>
+    </header>
+        <main>
+            <div class="container-5">
+                <div class="icon-digital"><i class="fa-regular fa-calendar-days"></i>Exams Services</div>
+                <div class="heading">
+                    <h1 class="fac-1">Exams & <span>Schedule</span></h1>
+                </div>
+                <p class="tail">Stay updated with your exams and academic schedule.</p>
+                <div class="empty-7"></div>
+            </div>
+            <div class="container-6">
+                <div class="colum-1">
+                    <img src="./img/Exams-schedule.png" alt="Exams & Schedule" width="200px">
+                    <div class="empt"></div>
+                </div>
+                <div class="colum-2">
+                        <div class="heading">
+                            <h2 class="fac-1"><i class="fa-solid fa-graduation-cap"></i>Exams & Schedule</h2>
+                            <p class="tail">Check your exam schedules, see important dates,<br>and get all the details about your exams.</p>
+                        </div>
+                        <div class="cards">
+                <div class="item">
+                    <div class="icon">
+                        <i class="fa-regular fa-calendar-days"></i>
+                    </div>
+                    <div class="detailss">
+                        <h3>Exam Schedule</h3>
+                        <p>View your exam schedule</p>
+                    </div>
+                        <div class="icon-1">
+                        <i class="fa-solid fa-circle-arrow-right" id="ar"></i>
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="icon">
+                        <i class="fa-solid fa-bell"></i>
+                    </div>
+                    <div class="detailss">
+                        <h3>Important Dates</h3>
+                        <p>Know all important dates</p>
+                    </div>
+                        <div class="icon-1">
+                        <i class="fa-solid fa-circle-arrow-right" id="ar"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    </main>
+    </div>
+                <script>
+let menu = document.getElementById("dropdownMenu");
+let userMenu = document.querySelector(".user-menu");
+
+function toggleMenu(event) {
+    event.preventDefault();
+    event.stopPropagation();
+
+    menu.style.display =
+        menu.style.display === "block" ? "none" : "block";
+}
+
+document.addEventListener("click", function(event) {
+    if (!userMenu.contains(event.target)) {
+        menu.style.display = "none";
+    }
+});
+    </script>
+</body>
+</html>
